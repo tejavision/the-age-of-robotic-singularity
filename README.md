@@ -20,7 +20,7 @@ Written in plain language for readers new to the subject, it makes no prediction
 
 ## Where to read it
 
-Free on Google Play Books. The store listing link goes here as soon as it is live.
+Free to read here, in the EPUB or the PDF. A Google Play Books listing is being set up; the link goes here once it is live.
 
 ## About the book
 
