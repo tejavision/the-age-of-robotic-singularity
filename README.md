@@ -4,6 +4,8 @@
 
 **Vasupalli Teja**
 
+<img src="cover.png" alt="Cover: The Age of Robotic Singularity" width="280" />
+
 ---
 
 The Age of Robotic Singularity asks what actually changes when machine intelligence stops being a tool and starts setting its own direction. Across eight short chapters it follows one question: what happens when a machine can improve itself? It separates intelligence from consciousness, imagines a city that runs its night shift without people, asks whether a machine can understand an emotion or only imitate one, and follows the ordinary decisions that decide whether a person stays in the room. It ends with two possible mornings in the year 2050.
